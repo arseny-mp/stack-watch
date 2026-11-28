@@ -247,6 +247,7 @@ https://github.com/anthonystaiger8-bit/memory-model
 https://github.com/anthropics/claude-code/commit/66edf5358349356774812264b75b8ea792f0d0a3
 https://github.com/anthropics/claude-code/issues
 https://github.com/anthropics/claude-code/issues/101349
+https://github.com/anthropics/claude-code/issues/105928
 https://github.com/anthropics/claude-code/issues/16537
 https://github.com/anthropics/claude-code/issues/17107
 https://github.com/anthropics/claude-code/issues/30467
