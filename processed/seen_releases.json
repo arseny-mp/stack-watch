@@ -168,7 +168,8 @@
     "v0.40.18-rc0",
     "v0.40.19",
     "v0.40.20-rc0",
-    "v0.40.19-rc0"
+    "v0.40.19-rc0",
+    "v0.40.20"
   ],
   "claude code": [
     "v2.1.165",
@@ -577,7 +578,8 @@
     "v20261127-nightly: Look up the no-color button's image from the receiver's class",
     "v20261126-nightly: Keep pinned tabs' content in a vertical tab bar",
     "v3.7.10beta2",
-    "v20261128-nightly: Create the double-width glyph context only when it is needed"
+    "v20261128-nightly: Create the double-width glyph context only when it is needed",
+    "v20261129-nightly: Make a browser session follow its profile after switching profiles"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -948,7 +950,13 @@
     "2026.10.34",
     "v2026.11.11",
     "2026.12.1-beta.1",
-    "release-publish/819935f64a4a-1795828734: refactor(test): trim unused plugin fixture setup (#206982)"
+    "release-publish/819935f64a4a-1795828734: refactor(test): trim unused plugin fixture setup (#206982)",
+    "2026.11.12",
+    "release-publish/28be8a51ee15-1795922261: fix: verify chat Stop recovery after dashboard pairing (#207888)",
+    "release-publish/4a82a8600a48-1795929266: fix(release): bootstrap smoke uses persistent agent creation",
+    "v2026.12.1-beta.2",
+    "2026.11.11",
+    "release-publish/9a279493175f-1795893932: fix(ios): distinguish Ultrafast from Fast in chat (#207471)"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -6479,7 +6487,35 @@
     "50674601",
     "50673880",
     "50671359",
-    "50671006"
+    "50671006",
+    "50687637",
+    "50684551",
+    "50690087",
+    "50689434",
+    "50688754",
+    "50686118",
+    "50685265",
+    "50685191",
+    "50682866",
+    "50680919",
+    "50680076",
+    "50690288",
+    "50681844",
+    "50671763",
+    "50689333",
+    "50688978",
+    "50687916",
+    "50687858",
+    "50687786",
+    "50686923",
+    "50686407",
+    "50685880",
+    "50684530",
+    "50683933",
+    "50683410",
+    "50683396",
+    "50680216",
+    "50680059"
   ],
   "tmux": [
     "tmux 3.7-rc",

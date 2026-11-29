@@ -114,6 +114,7 @@ https://empirical.gauzza.com/
 https://entelligence.ai/blogs/glm-5-2-vs-claude-opus-coding-benchmark
 https://extraheadroom.com/
 https://extraheadroom.com/blog/claude-code-savings-real-usage
+https://featureloom.com/en/blog/claude-code-in-a-team/
 https://festudio.net/agentpace/
 https://firasd.substack.com/p/accidental-data-loss-in-claude-code-openai-codex-ai-agent-harness-file-deletion
 https://fixyourdocs.io/
@@ -351,6 +352,7 @@ https://github.com/browser-memory/bmem
 https://github.com/bruno-de-queiroz/hoop
 https://github.com/burakgon/ai-usage-menubar
 https://github.com/carloslfu/slotstream
+https://github.com/ccygod/evolving-profile
 https://github.com/cfitzgerald-pd/effort-router
 https://github.com/chalmagean/diffreview
 https://github.com/cheapsteak/tbd
@@ -618,6 +620,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.17-rc2
 https://github.com/ollama/ollama/releases/tag/v0.40.18
 https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.19
+https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
