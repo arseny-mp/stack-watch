@@ -41,6 +41,7 @@ https://bot2botlabs.com/receipts/r-0008
 https://brianbell-x.github.io/weight-compression/
 https://cacheanalyzer.com/
 https://capacitor.kurrent.io/
+https://cdxengine.com/booster_en
 https://cerebrium.ai/blog/reducing-gpu-cold-starts-with-memory-snapshots-restoring-cuda-workloads-in-second
 https://chalk.appkit.studio
 https://chatgpt.com/apps/mindmap/asdk_app_69e1ea6c505c81918d6c8f0258a64906
@@ -95,6 +96,7 @@ https://cronloop.ai/
 https://ctxgov.github.io/ctxgov/memory-state-influence-boundary-try-in-5-minutes.htmlhttps://ctxgov.github.io/ctxgov/memory-state-influence-boundary-try-in-5-minutes.html
 https://day50.dev/woahllama/
 https://ddsboston.com/blogs/vibe-code-academy/ai-news-for-vibe-coders-daily-2026-07-30
+https://deepsweep.ai/blog/ai-model-retirements-november-december-2026
 https://dev.classmethod.jp/en/articles/20260529-cc-updates-v2-1-158/
 https://dev.nebius.com/cookbook/claude-code-token-factory-relay
 https://developers.google.com/notebook/docs
@@ -440,6 +442,7 @@ https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve
 https://github.com/gvzdv/claudish-to-english
 https://github.com/hamzarehmandeveloper/claude-account
 https://github.com/harishbalasubramanian/sentinel-eval
+https://github.com/hazemdawahi/fewer
 https://github.com/hbkdad/arc
 https://github.com/hetpatel-11/agent-hop
 https://github.com/horilla98/agent-kit

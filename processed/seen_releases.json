@@ -320,7 +320,8 @@
     "v2.1.329",
     "v2.1.330",
     "v2.1.331",
-    "v2.1.332"
+    "v2.1.332",
+    "v2.1.333"
   ],
   "mem0": [
     "v2.4.6",
@@ -579,7 +580,8 @@
     "v20261126-nightly: Keep pinned tabs' content in a vertical tab bar",
     "v3.7.10beta2",
     "v20261128-nightly: Create the double-width glyph context only when it is needed",
-    "v20261129-nightly: Make a browser session follow its profile after switching profiles"
+    "v20261129-nightly: Make a browser session follow its profile after switching profiles",
+    "v20261130-nightly: Translate the Spaces restoration notice"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -956,7 +958,10 @@
     "release-publish/4a82a8600a48-1795929266: fix(release): bootstrap smoke uses persistent agent creation",
     "v2026.12.1-beta.2",
     "2026.11.11",
-    "release-publish/9a279493175f-1795893932: fix(ios): distinguish Ultrafast from Fast in chat (#207471)"
+    "release-publish/9a279493175f-1795893932: fix(ios): distinguish Ultrafast from Fast in chat (#207471)",
+    "2026.12.1-beta.3",
+    "release-publish/5ebb96bda472-1796057844: fix(acp): report a stopped prompt as cancelled after reconnect (#209358)",
+    "2026.12.1-beta.2"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -6515,7 +6520,50 @@
     "50683410",
     "50683396",
     "50680216",
-    "50680059"
+    "50680059",
+    "50707490",
+    "50704614",
+    "50704470",
+    "50703263",
+    "50693631",
+    "50706778",
+    "50706734",
+    "50706346",
+    "50706269",
+    "50705693",
+    "50703767",
+    "50703730",
+    "50702815",
+    "50702137",
+    "50701867",
+    "50701847",
+    "50700881",
+    "50700425",
+    "50699451",
+    "50698797",
+    "50697101",
+    "50696959",
+    "50696481",
+    "50695999",
+    "50697650",
+    "50706542",
+    "50706343",
+    "50706222",
+    "50706182",
+    "50704535",
+    "50704053",
+    "50702951",
+    "50701903",
+    "50701614",
+    "50701357",
+    "50700948",
+    "50700891",
+    "50700707",
+    "50699734",
+    "50699146",
+    "50698709",
+    "50698247",
+    "50697831"
   ],
   "tmux": [
     "tmux 3.7-rc",
