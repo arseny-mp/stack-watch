@@ -1,17 +1,16 @@
 📅 <b>Stack Watch — Итоги недели (Weekly Rollup)</b>
 Период: за последние 7 дней
 
-📅 <b>2026-11-27:</b>
+📅 <b>2026-12-04:</b>
   <b>Do now:</b>
-  • Commit: Merge pull request #5677 from modelcontextprotocol/v2/fix/ghsa-5pwg-5… — Обновить используемые MCP-серверы Desktop Commander до актуальных версий с патчами безопасности (~20 минут).
-  • Commit: Merge pull request #5673 from modelcontextprotocol/v2/fix/ghsa-3whj-m… — Выполнить `npm update` / `pip install --upgrade` для пакетов MCP серверов в окружении Desktop Commander (~15 минут).
-  • Commit: Merge pull request #5675 from modelcontextprotocol/v2/fix/ghsa-f33v-8… — Обновить MCP зависимости до защищенной версии (~15 минут).
-  • Commit: Merge pull request #5672 from modelcontextprotocol/v2/fix/ghsa-6663-f… — Обновить MCP серверы в Desktop Commander (~15 минут).
-  • Commit: Merge pull request #5679 from modelcontextprotocol/v2/fix/ghsa-qf89-h… — Обновить MCP серверы в Desktop Commander (~15 минут).
-  • Commit: Merge pull request #5674 from modelcontextprotocol/v2/fix/ghsa-wvv2-6… — Обновить MCP серверы в Desktop Commander (~15 минут).
-  • Commit: Merge pull request #5678 from modelcontextprotocol/v2/fix/ghsa-g7v6-h… — Обновить MCP серверы в Desktop Commander (~15 минут).
-  • Commit: Merge pull request #5676 from modelcontextprotocol/v2/fix/ghsa-48j5-h… — Обновить MCP серверы в Desktop Commander (~15 минут).
+  • HN: Show HN: Claude Code hooks that stop agents from reading secret values — Настроить safety hooks в конфигурации Claude Code CLI для защиты секретных данных (~1 час).
+  • HN: Wispr Flow sends desktop app text to the cloud by default (how to turn it off) — Изменить настройки Wispr Flow: отключить feature-context-awareness для предотвращения утечек (~0.2 часа).
   <b>Experiment:</b>
-  • HN: Claude Code Skills Now Sharable Across Teams — Проверить паттерн экспорта/импорта кастомных навыков в `.claude/skills/` (~30 минут).
-  • HN: Show HN: Hooks that stop Claude Code from faking tests and inventing packages — Интегрировать образцы хуков валидации тестов в тестовый проект Claude Code (~40 минут).
+  • Release v20261203-nightly: Let API scripts create sessions from a profile GUID — Протестировать API создания сессий по Profile GUID в скриптах iTerm2 (~0.5 часа).
+  • HN: Show HN: Readback – hear Claude Code and approve its prompts by voice — Протестировать голосовое подтверждение промптов в одном тестовом сценарии CLI (~1 час).
+  • HN: Show HN: Self-improving Claude Code with turn-counter hook — Проверить работу turn-counter hook на одном тестовом запуске Claude Code CLI (~1 час).
+  • HN: Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude — Протестировать Chrome-расширение DNey Guard на перехвате чувствительных данных (~0.5 часа).
+  • HN: Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost) — Запустить Merlin для отслеживания расходов и субагентов в тестовом прогоне Codex/Claude (~1 час).
+  • HN: Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS — Протестировать RawTrail при выполнении потенциально опасных bash-команд (~1 час).
+  • HN: Local-first <1ms Bash guardrail and decision trace CLI for Claude Code, Codex — Интегрировать Tucana Code в локальную цепочку Codex/Claude Code (~1 час).
 

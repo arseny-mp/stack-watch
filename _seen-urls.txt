@@ -106,6 +106,7 @@ https://devloop.sh
 https://digg.com/tech/fktxxvtg
 https://discuss.ai.google.dev/t/interaction-api-sdk-incompability/168788
 https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-image
+https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness
 https://downdetector.com.br/en/status/claude-ai/
 https://draper.chat/dev/the-ultimate-claude-code-parallelisation-guide-2026
 https://ecc.kodelyth.com
@@ -175,6 +176,7 @@ https://github.com/IsuruMaduranga/one-code
 https://github.com/IterateAI/compression
 https://github.com/JeevanJoshi2061/titan_engine_core
 https://github.com/John99101/claude-code-project-template
+https://github.com/JonnaMat/claude-skill-self-improve
 https://github.com/KarelTestSpecial/real-agent-setup
 https://github.com/KerryRitter/parley
 https://github.com/KonghaYao/peri
@@ -211,8 +213,10 @@ https://github.com/PixiBixi/tickler
 https://github.com/Poi5eN/Nexus
 https://github.com/Pupok462/open-geo
 https://github.com/RahulBalakavi/cc-limit-pacer
+https://github.com/RawTrail/RawTrail
 https://github.com/RazinAI/deputy
 https://github.com/RimantasZ/contextspy
+https://github.com/SANTHAN-KUMAR/kllm
 https://github.com/Santosh-Prasad-Verma/ClaudeGate
 https://github.com/SaravananJaichandar/world-model-mcp
 https://github.com/StoneSteel27/AutomatiQ
@@ -234,6 +238,7 @@ https://github.com/aattaran/subagents-mcp
 https://github.com/abdiraimov-otabek/claude-code-og-image-skill
 https://github.com/adityaarunsinghal/cc-hindsight
 https://github.com/ahmtsahin/claude-env-tabs
+https://github.com/aisona-lab/tucana-code
 https://github.com/aiusageball/ai-usage-ball
 https://github.com/ajithraghavan/make-it-click
 https://github.com/alagiz/cc-context-telemetry
@@ -242,6 +247,7 @@ https://github.com/alainnothere/llama.cpp/commit/77b124a7ab56e0f1c33c025344a9c63
 https://github.com/alessiodonato/forchetta
 https://github.com/alex-reysa/glueRun-go
 https://github.com/alexabbi/fcc
+https://github.com/alittlenerdy/claude-code-safety-hooks
 https://github.com/allixsenos/asu
 https://github.com/amiinwani/whoburnedmore.com
 https://github.com/amirzak/claude-code-voice-uh-filter
@@ -249,6 +255,7 @@ https://github.com/amywork777/lipflow
 https://github.com/andausman/comemo
 https://github.com/anlor1002-alt/regressionledger
 https://github.com/anonbeat1/overheard
+https://github.com/antflydb/antfly/tree/main/examples/dictation
 https://github.com/anthonystaiger8-bit/memory-model
 https://github.com/anthropics/claude-code/commit/66edf5358349356774812264b75b8ea792f0d0a3
 https://github.com/anthropics/claude-code/issues
@@ -343,6 +350,7 @@ https://github.com/arturlimaaa/terminito
 https://github.com/atelier-ws/atelier
 https://github.com/avenna01-ceo/claude-code-survival-kr
 https://github.com/aw3-technology/openeye.sh
+https://github.com/badedokun/readback
 https://github.com/barvhaim/code-security-skills
 https://github.com/bernatsampera/show-context
 https://github.com/berwinsingh/oldhand
@@ -417,12 +425,14 @@ https://github.com/gavingolden/flow/
 https://github.com/gesposito/dotfactory
 https://github.com/gethrbr/context-tax
 https://github.com/ggml-org/llama.cpp/pull/24219
+https://github.com/ggml-org/llama.cpp/pull/33626
 https://github.com/ghosthat-studio/handoffs
 https://github.com/github/github-mcp-server/pull/2571
 https://github.com/github/github-mcp-server/releases/tag/v1.0.5
 https://github.com/github/github-mcp-server/releases/tag/v1.1.0
 https://github.com/github/github-mcp-server/releases/tag/v1.1.1
 https://github.com/github/github-mcp-server/releases/tag/v1.1.2
+https://github.com/gkasinath2020/dney-guard-chrome
 https://github.com/gmhoward9289-ops/roost
 https://github.com/gnachman/iTerm2/releases/tag/v20260606-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20260621-nightly
@@ -437,6 +447,7 @@ https://github.com/gnachman/iTerm2/releases/tag/v20260922-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20260927-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261012-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261109-nightly
+https://github.com/gnachman/iTerm2/releases/tag/v20261203-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.0
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.7
 https://github.com/grimmerk/memsaga
@@ -544,6 +555,7 @@ https://github.com/mupt-ai/relaymux
 https://github.com/natsu0529/agent-mcts
 https://github.com/navbuildz/ai-usage-menu
 https://github.com/naw103/claude-routine-cleanup
+https://github.com/ncuria/nogt
 https://github.com/nestedmind/larceny
 https://github.com/netil/goyangi
 https://github.com/nickyreinert/iTermSysMon
@@ -627,6 +639,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.18
 https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.19
 https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
+https://github.com/ollama/ollama/releases/tag/v0.40.21
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -826,6 +839,7 @@ https://mem0.ai/blog/how-to-enable-memory-in-your-agentic-stack-with-a-single-co
 https://mem0.ai/blog/introducing-agentmode-mem0-signup-without-a-human-in-the-loop
 https://memelang.net/11/
 https://mentedb.com/compare/mem0
+https://merlin.dev
 https://meshintelligence.substack.com/p/how-to-use-github-as-long-term-memory
 https://michaellivs.com/blog/system-reminders-steering-agents/
 https://mirekhovorka.cz/en/blog/shared-ai-memory-obsidian-vault/
