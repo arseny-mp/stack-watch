@@ -174,7 +174,8 @@
     "v0.40.21-rc0",
     "v0.40.20-rc3",
     "v0.40.20-rc2",
-    "v0.40.20-rc1"
+    "v0.40.20-rc1",
+    "v0.40.22"
   ],
   "claude code": [
     "v2.1.165",
@@ -329,7 +330,8 @@
     "v2.1.333",
     "v2.1.334",
     "v2.1.336",
-    "v2.1.335"
+    "v2.1.335",
+    "v2.1.337"
   ],
   "mem0": [
     "v2.4.6",
@@ -593,7 +595,9 @@
     "v20261201-nightly: Make drawing tabs cheaper in the Tahoe style (#846)",
     "v20261204-nightly",
     "v20261203-nightly: Let API scripts create sessions from a profile GUID",
-    "v20261202-nightly: Record the migration's bugs, claims, decisions and notes"
+    "v20261202-nightly: Record the migration's bugs, claims, decisions and notes",
+    "v20261205-nightly",
+    "v3.7.10beta3"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -986,7 +990,13 @@
     "release-publish/2183a31b6cea-1796324892: fix(release): use pinned notes for core npm stable carry",
     "release-publish/f93db49216bc-1796321723: fix(release): publish refreshed notes for a signed stable tag (#211596)",
     "release-publish/ce263b22c5ba-1796316981: fix(release): load the core roster readback with tsx",
-    "2026.12.1-beta.4"
+    "2026.12.1-beta.4",
+    "2026.12.3",
+    "v2026.10.35",
+    "release-publish/9d6bc0662f60-1796433980",
+    "2026.12.6-beta.1",
+    "release-publish/3bd8d16dd438-1796426788: docs(ollama): clarify compatible context configuration (#194228)",
+    "release-publish/a7672f3e51a1-1796433038: refactor: share setup across process diagnostics tests"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -1232,7 +1242,27 @@
     "3666944",
     "99215e5",
     "53afb97",
-    "ee4f57c"
+    "ee4f57c",
+    "e849e7c",
+    "a399368",
+    "55eba5d",
+    "852cf65",
+    "e97638e",
+    "5e39582",
+    "78ae7de",
+    "f27b764",
+    "a095d7d",
+    "93f0355",
+    "5d7b27e",
+    "597a263",
+    "ad9a7c7",
+    "a275196",
+    "5ca54c8",
+    "7a5f269",
+    "ab680b8",
+    "0dcd4f7",
+    "077bf32",
+    "90e2b01"
   ],
   "hn_discovery": [
     "48414924",
@@ -6686,7 +6716,32 @@
     "50756193",
     "50753795",
     "50752628",
-    "50752000"
+    "50752000",
+    "50774037",
+    "50776066",
+    "50775327",
+    "50775236",
+    "50774505",
+    "50774367",
+    "50773904",
+    "50773772",
+    "50772204",
+    "50771404",
+    "50771273",
+    "50771156",
+    "50770406",
+    "50770324",
+    "50769493",
+    "50766825",
+    "50765610",
+    "50765098",
+    "50737796",
+    "50769405",
+    "50768209",
+    "50767278",
+    "50765802",
+    "50765408",
+    "50764709"
   ],
   "tmux": [
     "tmux 3.7-rc",
