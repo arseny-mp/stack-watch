@@ -464,6 +464,7 @@ https://github.com/hetpatel-11/agent-hop
 https://github.com/horilla98/agent-kit
 https://github.com/hyperb1iss/sibyl
 https://github.com/hypersocialinc/namecom-cli
+https://github.com/ibrahim-bayer/claude-code-token-optimization-by-tool-call
 https://github.com/ibrahimkobeissy/harneo
 https://github.com/idodekerobo/draft
 https://github.com/imshaikot/browsentic
@@ -830,6 +831,7 @@ https://littleguys.hervalicio.us
 https://llama-dash.dev
 https://lognebudo.github.io/llmxray/docs/en/articles/ollama-prefill-metrics.html
 https://lore.link/blog/how-we-built-share
+https://lpm.cx
 https://lukasvonkunhardt.com/obsidian-claude-code-setup/
 https://m3.sineframe.com/blog/claude-code-vs-codex-mcp
 https://malucelli.net/posts/2026-09-07-how-i-extend-claude-code

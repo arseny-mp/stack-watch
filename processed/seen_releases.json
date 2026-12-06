@@ -597,7 +597,8 @@
     "v20261203-nightly: Let API scripts create sessions from a profile GUID",
     "v20261202-nightly: Record the migration's bugs, claims, decisions and notes",
     "v20261205-nightly",
-    "v3.7.10beta3"
+    "v3.7.10beta3",
+    "v20261206-nightly: Drag selected tabs together"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -996,7 +997,10 @@
     "release-publish/9d6bc0662f60-1796433980",
     "2026.12.6-beta.1",
     "release-publish/3bd8d16dd438-1796426788: docs(ollama): clarify compatible context configuration (#194228)",
-    "release-publish/a7672f3e51a1-1796433038: refactor: share setup across process diagnostics tests"
+    "release-publish/a7672f3e51a1-1796433038: refactor: share setup across process diagnostics tests",
+    "v2026.12.6-beta.2",
+    "release-publish/c9dc7423ccfe-1796561047: fix: let shell upgrades finish after Gateway startup maintenance",
+    "2026.10.35"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -6741,7 +6745,28 @@
     "50767278",
     "50765802",
     "50765408",
-    "50764709"
+    "50764709",
+    "50785290",
+    "50784893",
+    "50784247",
+    "50783722",
+    "50783712",
+    "50782546",
+    "50782255",
+    "50781708",
+    "50780135",
+    "50779417",
+    "50778093",
+    "50784540",
+    "50784435",
+    "50784771",
+    "50783495",
+    "50783245",
+    "50782127",
+    "50781750",
+    "50781537",
+    "50779419",
+    "50777521"
   ],
   "tmux": [
     "tmux 3.7-rc",
