@@ -369,6 +369,7 @@ https://github.com/carloslfu/slotstream
 https://github.com/ccygod/evolving-profile
 https://github.com/cfitzgerald-pd/effort-router
 https://github.com/chalmagean/diffreview
+https://github.com/chapati23/claude-context-breakdown/
 https://github.com/cheapsteak/tbd
 https://github.com/chebykinn/glp-ram
 https://github.com/chipmates/cctap
@@ -423,6 +424,7 @@ https://github.com/gabe4coding/claude-code-mode
 https://github.com/gadievron/raptor
 https://github.com/gageml/gage
 https://github.com/gavingolden/flow/
+https://github.com/gesposito/agent-librarian
 https://github.com/gesposito/dotfactory
 https://github.com/gethrbr/context-tax
 https://github.com/ggml-org/llama.cpp/pull/24219
@@ -763,6 +765,7 @@ https://github.com/tohid4n/qwen3.8-max-local-coding
 https://github.com/tomascupr/sous-chef
 https://github.com/tomreinert/claude-annotate
 https://github.com/tomw1808/flash-agents
+https://github.com/tonylee2016/guardians_of_the_token
 https://github.com/toshipepe/tokimeter
 https://github.com/totally-tim/effort-router
 https://github.com/trail-openers/qlaude
