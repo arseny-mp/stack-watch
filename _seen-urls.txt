@@ -140,6 +140,7 @@ https://github.com/Aident-AI/aident-skill
 https://github.com/AkuchiS/yap
 https://github.com/AlexKapadia/omni
 https://github.com/Alfredvc/aharness
+https://github.com/AstrowareAI/taskreceipt
 https://github.com/Avinash-jetwani/jevmem
 https://github.com/BEX-Robotics/rezoom
 https://github.com/Baeta78/token-economy
@@ -157,6 +158,7 @@ https://github.com/DiegoSalazar/AiSyncing
 https://github.com/Dilshod-Abdullayev/kvitansiya
 https://github.com/Dodaios/Dodaios
 https://github.com/Elpulgo/polysbx
+https://github.com/EpicWise/session-atlas
 https://github.com/EricAndrechek/Pacer
 https://github.com/ForeverSc/pinfix
 https://github.com/FramY2/ctxwise
@@ -198,6 +200,7 @@ https://github.com/MoonshotAI/kimi-cli/releases/tag/1.46.0
 https://github.com/MoonshotAI/kimi-code/releases/tag/@moonshot-ai/kimi-code@0.5.0
 https://github.com/MoonshotAI/kimi-code/releases/tag/@moonshot-ai/kimi-code@0.6.0
 https://github.com/MrTig-afk/claude-remote
+https://github.com/Muthu324/shiv-cli
 https://github.com/NagaYu/memseal
 https://github.com/NanoNets/Graft
 https://github.com/NeoLabHQ/context-engineering-kit
@@ -401,6 +404,7 @@ https://github.com/dot-shield/dotshield-releases
 https://github.com/dotbrt/dejaview
 https://github.com/drkokorev/context-diet
 https://github.com/drumih/turbo-fieldfare
+https://github.com/dukex/hark
 https://github.com/duqaXxX/seedeep
 https://github.com/dylanp12/alluvia
 https://github.com/edonadei/caliper
@@ -453,6 +457,7 @@ https://github.com/gnachman/iTerm2/releases/tag/v20261109-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261203-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.0
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.7
+https://github.com/govinargo-labs/cheesedb/releases/tag/v0.7.0
 https://github.com/grimmerk/memsaga
 https://github.com/gtapps/claude-code-hermit/
 https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve
@@ -692,6 +697,7 @@ https://github.com/patoles/ravenry
 https://github.com/proliferate-ai/proliferate
 https://github.com/ptmrio/harness-subagent
 https://github.com/puffinsoft/peek-cli
+https://github.com/pykul/metaclaude
 https://github.com/pyor-review/pyor-cli
 https://github.com/radu2lupu/limitbreak
 https://github.com/raed667/claudette
@@ -774,6 +780,7 @@ https://github.com/treyreynolds/iterm2-status
 https://github.com/tzafrir/whats-agent-doing
 https://github.com/uber/ADR
 https://github.com/ucsandman/legcli
+https://github.com/vale-dinap/lucidly
 https://github.com/valehelle/mocca-hub
 https://github.com/valmishq/valmis
 https://github.com/vanmiku/mydash
