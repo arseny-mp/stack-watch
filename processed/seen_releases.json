@@ -333,7 +333,9 @@
     "v2.1.336",
     "v2.1.335",
     "v2.1.337",
-    "v2.1.339"
+    "v2.1.339",
+    "v2.1.341",
+    "v2.1.340"
   ],
   "mem0": [
     "v2.4.6",
@@ -601,7 +603,8 @@
     "v20261205-nightly",
     "v3.7.10beta3",
     "v20261206-nightly: Drag selected tabs together",
-    "v20261208-nightly: Fix build warnings and treat warnings as errors everywhere"
+    "v20261208-nightly: Fix build warnings and treat warnings as errors everywhere",
+    "v20261209-nightly: Record kitty's reverse wraparound and last-column wrap behavior"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1012,7 +1015,17 @@
     "release-publish/4bf56e40b490-1796706683: fix: keep TUI session-picker choices across startup (#215361)",
     "release-publish/ec99bb10f141-1796720319: fix(release): make backport follow-up scans advisory (#215615)",
     "release-publish/d91cf4bdd095-1796756563: fix: explain when denied write blocks patching",
-    "2026.12.6-beta.2"
+    "2026.12.6-beta.2",
+    "2026.12.9-beta.2",
+    "v2026.12.9-beta.1",
+    "2026.12.7",
+    "2026.12.6",
+    "v2026.12.6-1",
+    "release-publish/1681645a754d-1796853285",
+    "release-publish/88ad547ec926-1796856474",
+    "release-publish/da969eb38a44-1796849062",
+    "release-publish/d77bf858d667-1796784186: fix(release): deepen the release tail for the final notes check",
+    "release-publish/d6ccce4cdf69-1796790698: UI: clearer widget and session control errors (#216273)"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -6860,7 +6873,47 @@
     "50806147",
     "50805729",
     "50805611",
-    "50805212"
+    "50805212",
+    "50827852",
+    "50825177",
+    "50823507",
+    "50819925",
+    "50830951",
+    "50830378",
+    "50827737",
+    "50826493",
+    "50825804",
+    "50825594",
+    "50824680",
+    "50823895",
+    "50822887",
+    "50822627",
+    "50822436",
+    "50822052",
+    "50821990",
+    "50821181",
+    "50820748",
+    "50820355",
+    "50818566",
+    "50817759",
+    "50816976",
+    "50817417",
+    "50829937",
+    "50829244",
+    "50829060",
+    "50828501",
+    "50828196",
+    "50827604",
+    "50826757",
+    "50826505",
+    "50826254",
+    "50824939",
+    "50824359",
+    "50824112",
+    "50822959",
+    "50820181",
+    "50818301",
+    "50817001"
   ],
   "tmux": [
     "tmux 3.7-rc",
@@ -6873,7 +6926,8 @@
     "tmux 3.8-rc",
     "tmux 3.8-rc2",
     "tmux 3.8-rc3",
-    "tmux 3.8"
+    "tmux 3.8",
+    "tmux 3.8a"
   ],
   "openhuman": [
     "v0.57.40",

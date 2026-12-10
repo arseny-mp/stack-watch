@@ -39,6 +39,7 @@ https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/
 https://blogs.zethian.com/when-deny-doesnt-win.html
 https://bot2botlabs.com/receipts/r-0008
 https://brianbell-x.github.io/weight-compression/
+https://bronto.io/blog/why-it-took-four-months-of-telemetry-to-fix-my-claude-code-setup
 https://cacheanalyzer.com/
 https://capacitor.kurrent.io/
 https://cdxengine.com/booster_en
@@ -210,6 +211,7 @@ https://github.com/Panda-Taps-LLC/watchdeck
 https://github.com/Perpeer/lazychat
 https://github.com/Perseus-Computing-LLC/mimir
 https://github.com/Perufitlife/awesome-backend-security
+https://github.com/Photon48/tinify-claude
 https://github.com/Piebald-AI/claude-code-system-prompts
 https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/system-prompt-autonomous-operation-guidelines.md
 https://github.com/PixiBixi/tickler
@@ -457,6 +459,7 @@ https://github.com/gnachman/iTerm2/releases/tag/v20261109-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261203-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.0
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.7
+https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0
 https://github.com/govinargo-labs/cheesedb/releases/tag/v0.7.0
 https://github.com/grimmerk/memsaga
 https://github.com/gtapps/claude-code-hermit/
@@ -504,6 +507,7 @@ https://github.com/lobu-ai/lobu
 https://github.com/loopedautomation/whisper
 https://github.com/lowenbjer/claude-terse
 https://github.com/lucastononro/cc-traj-seg
+https://github.com/magestican/claude-code-autosplit
 https://github.com/marciob/agenttab
 https://github.com/marciob/prompt-refiner
 https://github.com/mateusdcc/pi-gpt-search
@@ -561,6 +565,7 @@ https://github.com/modelcontextprotocol/servers/commit/faef80baca51f9c9277341422
 https://github.com/mohsen1/git-lazy-mount
 https://github.com/momoraul/Lupen
 https://github.com/moorcheh-ai/memanto
+https://github.com/mrsachindixit/thryd
 https://github.com/msertdev/deadweight
 https://github.com/munvard/dockterm
 https://github.com/mupt-ai/relaymux
@@ -788,6 +793,7 @@ https://github.com/vectorize-io/hindsight
 https://github.com/vedant-shah/clawd-hq
 https://github.com/victorcarrico/arvre
 https://github.com/vitalysim/browser-bridge
+https://github.com/vkuprin/grep-vs-serena-vs-semble
 https://github.com/vssinghh/leaktap
 https://github.com/vukkt/token-warden
 https://github.com/waldekmastykarz/atifact
