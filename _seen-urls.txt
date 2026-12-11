@@ -132,6 +132,7 @@ https://gist.github.com/AdnaneKhan/0a0edb5620d5214282ef4027caad8950
 https://gist.github.com/carrollco/bec001c7d337b49a7449bc8f9558854c
 https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce
 https://gitdb.net
+https://github.com/0xSero/claude-exit
 https://github.com/0xmmo/crew/
 https://github.com/214140846/browser-hands
 https://github.com/APareek89/power-coding
@@ -562,6 +563,7 @@ https://github.com/modelcontextprotocol/servers/commit/f20ce8eaa66bf7a6a6c6294d1
 https://github.com/modelcontextprotocol/servers/commit/f46d9578190b476b3501923ea8977d899e8db2cb
 https://github.com/modelcontextprotocol/servers/commit/f7221c4d026901bc64326e4471632ddf942b06a2
 https://github.com/modelcontextprotocol/servers/commit/faef80baca51f9c9277341422729ed162927e72f
+https://github.com/moelsaka01/rulecheck
 https://github.com/mohsen1/git-lazy-mount
 https://github.com/momoraul/Lupen
 https://github.com/moorcheh-ai/memanto
@@ -658,6 +660,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.19
 https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.21
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0
+https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -759,6 +762,7 @@ https://github.com/sorena-ai/service-catalog-mcp/tree/main
 https://github.com/superalp1985/fame-knowledge-agent-gateway
 https://github.com/svailla4/glimpse
 https://github.com/swapnildahiphale/compactly
+https://github.com/sx4im/replaylens
 https://github.com/taskcue/taskcue
 https://github.com/thedotmack/claude-mem/issues/5176
 https://github.com/thegoodguysla/myco-brain
@@ -789,6 +793,7 @@ https://github.com/vale-dinap/lucidly
 https://github.com/valehelle/mocca-hub
 https://github.com/valmishq/valmis
 https://github.com/vanmiku/mydash
+https://github.com/vanwho/aco-buun-llama-cpp/blob/1.1.0/benchmarks/qwen4-35b-a3b/README.md
 https://github.com/vectorize-io/hindsight
 https://github.com/vedant-shah/clawd-hq
 https://github.com/victorcarrico/arvre
@@ -853,6 +858,7 @@ https://m3.sineframe.com/blog/claude-code-vs-codex-mcp
 https://malucelli.net/posts/2026-09-07-how-i-extend-claude-code
 https://marktechpost.com
 https://mauroepce.dev/blog/trust-boundaries-claude-code
+https://mcp.hermitbox.dev
 https://medium.com/@Koukyosyumei/how-claude-code-completely-broke-my-git-worktree-fc74effc9c4e
 https://medium.com/@Koukyosyumei/how-to-quantitatively-evaluate-prompt-quality-in-claude-code-and-codex-47f2f27f4bc5
 https://medium.com/@dat999zx/five-failure-modes-around-fact-retirement-in-agent-memory-with-measurements-55148df8b7e0
@@ -924,6 +930,7 @@ https://news.ycombinator.com/item?id=50352757
 https://news.ycombinator.com/item?id=50365442
 https://news.ycombinator.com/item?id=50467233
 https://news.ycombinator.com/item?id=50530028
+https://news.ycombinator.com/item?id=50844369
 https://note.com/roten/n/nac8aef48851f
 https://novakit.tech/
 https://octamem.com

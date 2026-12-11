@@ -1,16 +1,11 @@
 📅 <b>Stack Watch — Итоги недели (Weekly Rollup)</b>
 Период: за последние 7 дней
 
-📅 <b>2026-12-04:</b>
-  <b>Do now:</b>
-  • HN: Show HN: Claude Code hooks that stop agents from reading secret values — Настроить safety hooks в конфигурации Claude Code CLI для защиты секретных данных (~1 час).
-  • HN: Wispr Flow sends desktop app text to the cloud by default (how to turn it off) — Изменить настройки Wispr Flow: отключить feature-context-awareness для предотвращения утечек (~0.2 часа).
+📅 <b>2026-12-11:</b>
   <b>Experiment:</b>
-  • Release v20261203-nightly: Let API scripts create sessions from a profile GUID — Протестировать API создания сессий по Profile GUID в скриптах iTerm2 (~0.5 часа).
-  • HN: Show HN: Readback – hear Claude Code and approve its prompts by voice — Протестировать голосовое подтверждение промптов в одном тестовом сценарии CLI (~1 час).
-  • HN: Show HN: Self-improving Claude Code with turn-counter hook — Проверить работу turn-counter hook на одном тестовом запуске Claude Code CLI (~1 час).
-  • HN: Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude — Протестировать Chrome-расширение DNey Guard на перехвате чувствительных данных (~0.5 часа).
-  • HN: Show HN: Merlin – An X-ray for Claude/codex/pi sessions (subagents, forks, cost) — Запустить Merlin для отслеживания расходов и субагентов в тестовом прогоне Codex/Claude (~1 час).
-  • HN: Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS — Протестировать RawTrail при выполнении потенциально опасных bash-команд (~1 час).
-  • HN: Local-first <1ms Bash guardrail and decision trace CLI for Claude Code, Codex — Интегрировать Tucana Code в локальную цепочку Codex/Claude Code (~1 час).
+  • HN: Qwen4-35B-A3B at 114 tok/s on RTX 4080 — Протестировать квантованный Qwen4-35B на локальном инференсе через llama.cpp / Ollama (~1 час).
+  • HN: GitHub -Claude-exit: Salvage all Claude Code sessions and data — Протестировать скрипт claude-exit для дампа и экспорт-бэкапа сессий Claude Code (~30 минут).
+  • HN: Show HN: RuleCheck – does Claude Code follow your Claude.md and AGENTS.md? — Запустить RuleCheck в одном из рабочих репозиториев для проверки соблюдения CLAUDE.md (~45 минут).
+  • HN: Show HN: ReplayLens – Local DevTools for Inspecting Claude Code Jsonl Sessions — Установить ReplayLens и протестировать разбор сложных логов сессии Claude Code (~30 минут).
+  • HN: Show HN: Paste one URL into Claude Code and it gets its own Linux machine — Протестировать Hermitbox MCP для изолированного запуска ненадежного кода в Claude Code (~1 час).
 
