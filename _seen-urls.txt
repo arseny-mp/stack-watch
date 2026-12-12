@@ -563,6 +563,7 @@ https://github.com/modelcontextprotocol/servers/commit/f20ce8eaa66bf7a6a6c6294d1
 https://github.com/modelcontextprotocol/servers/commit/f46d9578190b476b3501923ea8977d899e8db2cb
 https://github.com/modelcontextprotocol/servers/commit/f7221c4d026901bc64326e4471632ddf942b06a2
 https://github.com/modelcontextprotocol/servers/commit/faef80baca51f9c9277341422729ed162927e72f
+https://github.com/modelcontextprotocol/servers/commit/feae30f49ab010b307dab169539ed593e2e9c973
 https://github.com/moelsaka01/rulecheck
 https://github.com/mohsen1/git-lazy-mount
 https://github.com/momoraul/Lupen
@@ -661,6 +662,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.21
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1
+https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
