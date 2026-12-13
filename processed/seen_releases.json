@@ -610,7 +610,10 @@
     "v20261208-nightly: Fix build warnings and treat warnings as errors everywhere",
     "v20261209-nightly: Record kitty's reverse wraparound and last-column wrap behavior",
     "v20261210-nightly: Update the quit prompt footer test for the new Settings path wording",
-    "v20261211-nightly: Choose a lone match when Return is pressed in the profile filter"
+    "v20261211-nightly: Choose a lone match when Return is pressed in the profile filter",
+    "v20261212-nightly: Keep the Unix-domain socket path as Swift bytes, not a C string",
+    "v3.7.11beta1",
+    "v3.7.10"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1042,7 +1045,11 @@
     "v2026.12.12-beta.1",
     "2026.12.9",
     "release-publish/47380a31e789-1796980476: fix(discord): keep queued answers when starter lookups fail (#218285)",
-    "release-publish/76c7719f99b5-1796976029: fix: explain when Models saves a key outside the account order (#218050)"
+    "release-publish/76c7719f99b5-1796976029: fix: explain when Models saves a key outside the account order (#218050)",
+    "2026.12.12-beta.2",
+    "2026.12.10",
+    "release-publish/9daf0bc2937b-1797099779",
+    "2026.12.12-beta.1"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -7034,7 +7041,28 @@
     "50852739",
     "50851935",
     "50851374",
-    "50849359"
+    "50849359",
+    "50866748",
+    "50865873",
+    "50871130",
+    "50870678",
+    "50870633",
+    "50868825",
+    "50866433",
+    "50866097",
+    "50862399",
+    "50866701",
+    "50866473",
+    "50871064",
+    "50871003",
+    "50870160",
+    "50869995",
+    "50867991",
+    "50866154",
+    "50864658",
+    "50864492",
+    "50864380",
+    "50863903"
   ],
   "tmux": [
     "tmux 3.7-rc",

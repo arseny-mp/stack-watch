@@ -512,6 +512,7 @@ https://github.com/magestican/claude-code-autosplit
 https://github.com/marciob/agenttab
 https://github.com/marciob/prompt-refiner
 https://github.com/mateusdcc/pi-gpt-search
+https://github.com/max-sixty/sparkjoy/blob/main/docs/when-to-compact.md
 https://github.com/mcancellotti/tokendiet
 https://github.com/mem0ai/mem0/releases/tag/cli-node-v0.2.8
 https://github.com/mem0ai/mem0/releases/tag/cli-v0.2.7
