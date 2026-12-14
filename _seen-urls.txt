@@ -829,6 +829,7 @@ https://help.openai.com/en/articles/8590148-memory-faq
 https://help.openai.com/en/articles/9624314-model-release-notes
 https://hextrap.com/products/firewall/
 https://hindsight.vectorize.io/blog/2026/11/03/hindsight-models
+https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html
 https://hiver.sh
 https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
 https://hyperbox.sh
@@ -968,6 +969,7 @@ https://platform.claude.com/docs/en/models/haiku-5-5/overview
 https://platform.claude.com/docs/en/release-notes/overview
 https://pmbai.dev
 https://portal.cybercorpresearch.com/
+https://properpath.ai/resources/codex-skill-for-claude-code
 https://puremint.co.uk/blog/stop-your-ai-memory-file-rotting/
 https://purr.arunbrahma.com
 https://pypi.org/project/subagent-fleet/

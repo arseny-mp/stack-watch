@@ -613,7 +613,8 @@
     "v20261211-nightly: Choose a lone match when Return is pressed in the profile filter",
     "v20261212-nightly: Keep the Unix-domain socket path as Swift bytes, not a C string",
     "v3.7.11beta1",
-    "v3.7.10"
+    "v3.7.10",
+    "v20261213-nightly: Tell the migration's agents to read rules for their purpose"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1049,7 +1050,9 @@
     "2026.12.12-beta.2",
     "2026.12.10",
     "release-publish/9daf0bc2937b-1797099779",
-    "2026.12.12-beta.1"
+    "2026.12.12-beta.1",
+    "v2026.11.33",
+    "release-publish/ff467ac19648-1797206416"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -7062,7 +7065,27 @@
     "50864658",
     "50864492",
     "50864380",
-    "50863903"
+    "50863903",
+    "50876647",
+    "50883577",
+    "50883144",
+    "50882732",
+    "50881972",
+    "50880598",
+    "50879176",
+    "50877922",
+    "50876719",
+    "50874971",
+    "50873096",
+    "50872804",
+    "50863168",
+    "50863010",
+    "50883381",
+    "50877184",
+    "50876188",
+    "50873078",
+    "50873021",
+    "50871921"
   ],
   "tmux": [
     "tmux 3.7-rc",
