@@ -350,6 +350,7 @@ https://github.com/anthropics/claude-code/releases/tag/v2.1.295
 https://github.com/anthropics/claude-code/releases/tag/v2.1.310
 https://github.com/anthropics/claude-code/releases/tag/v2.1.322
 https://github.com/anthropics/claude-code/releases/tag/v2.1.337
+https://github.com/anthropics/claude-code/releases/tag/v2.1.347
 https://github.com/anthropics/claude-code/tree/main/mods/agents-md
 https://github.com/arimwilson/openremainderbot
 https://github.com/arsenis-cmd/clai-benchmarks
@@ -664,6 +665,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.21
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2
+https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -775,6 +777,7 @@ https://github.com/tigerless-labs/autoharness
 https://github.com/tikalk/adlc-team-skills
 https://github.com/tiliondev/fortress/tree/main/mcp
 https://github.com/tiny-cloud-ventures/amnesia
+https://github.com/tjag01/parallel
 https://github.com/tmux/tmux/releases/tag/3.7
 https://github.com/tmux/tmux/releases/tag/3.7a
 https://github.com/tmux/tmux/releases/tag/3.8-rc
@@ -973,6 +976,7 @@ https://properpath.ai/resources/codex-skill-for-claude-code
 https://puremint.co.uk/blog/stop-your-ai-memory-file-rotting/
 https://purr.arunbrahma.com
 https://pypi.org/project/subagent-fleet/
+https://quesma.com/blog/collect-session-transcripts-opentelemetry/
 https://rabin-a.github.io/mcp-router/#benchmark
 https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/handoff-codex-continue.gif
 https://rcruz.dev/wake/
@@ -1084,6 +1088,7 @@ https://www.helpnetsecurity.com/2026/05/27/anthropic-claude-code-security-guidan
 https://www.helpnetsecurity.com/2026/06/17/ai-agents-offensive-cyber-operations-claude-codex/
 https://www.jvt.me/posts/2026/11/03/honest-claude-meatproxy/
 https://www.lancedb.com/blog/semantic-memory-for-hermes-agent-with-lancedb
+https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity
 https://www.makeuseof.com/fixed-claudes-memory-problem-postgres-database-changed-everything/
 https://www.makeuseof.com/tried-notebooklms-new-gemini-integration-and-its-powerful-but-risky/
 https://www.manifold.security/blog/ai-coding-agents-git-hijack
