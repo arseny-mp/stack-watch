@@ -233,6 +233,7 @@ https://github.com/Toadoum/ai-research-skill
 https://github.com/ToxicPine/offloads
 https://github.com/Trivo25/code-airlock
 https://github.com/Twigpine/openrecall
+https://github.com/UseHandoff/agentenv
 https://github.com/Watari995/cc-preview
 https://github.com/WellWells/agentswap
 https://github.com/Ymirke/tmux-agent-switcher
@@ -666,6 +667,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0
+https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -678,6 +680,7 @@ https://github.com/openai/codex/releases/tag/rust-v0.136.0-alpha.1
 https://github.com/openai/codex/releases/tag/rust-v0.136.0-alpha.2
 https://github.com/openai/codex/releases/tag/rust-v0.137.0
 https://github.com/openclaw/openclaw
+https://github.com/openclaw/openclaw/releases/tag/release-publish%2F37ebc85b5e5a-1797317727
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F468054f93c43-1787921799
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F514a224c6eab-1794576299
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F556a2ee276f0-20260718
@@ -709,6 +712,7 @@ https://github.com/patibandlavenkatamanideep/memoryops-ai
 https://github.com/patoles/ravenry
 https://github.com/proliferate-ai/proliferate
 https://github.com/ptmrio/harness-subagent
+https://github.com/ptya/pdex
 https://github.com/puffinsoft/peek-cli
 https://github.com/pykul/metaclaude
 https://github.com/pyor-review/pyor-cli
@@ -739,6 +743,7 @@ https://github.com/rondoflow/rondoflow
 https://github.com/ronle/clayrune
 https://github.com/rwhaling/fuchikoma
 https://github.com/s3onghyun/agent-otel-kit
+https://github.com/sachin-philip/herdr-agent-ask
 https://github.com/sahrizvi/codex-remote-control
 https://github.com/saikiran-rs/merge-sessions-across-accounts
 https://github.com/saksham10arora-dotcom/everything-claude-codex
@@ -795,6 +800,7 @@ https://github.com/treyreynolds/iterm2-status
 https://github.com/tzafrir/whats-agent-doing
 https://github.com/uber/ADR
 https://github.com/ucsandman/legcli
+https://github.com/vahapogut/claude-add-model
 https://github.com/vale-dinap/lucidly
 https://github.com/valehelle/mocca-hub
 https://github.com/valmishq/valmis
@@ -849,6 +855,7 @@ https://joshlf.com/posts/memory-safety-life-and-death/
 https://jsdev.space/claude-code-settings-software-architect/
 https://karanbansal.in/blog/loop-engineering/
 https://kastra.ai/
+https://kextcache.com/hindsight-ai-memory-setup-guide/
 https://keyghost.dev/
 https://labs.flur.ee/docs/memory
 https://labyrinthanalyticsconsulting.com/blog/claude-memory-primitive-vs-loreconvo-vs-claude-mem-vs-mem0
@@ -967,6 +974,7 @@ https://perseus.observer/blog/built-perseus-vault-obsidian-wasnt-cutting-it/
 https://phasespace.co/blog/git-blame-for-your-agents-memory/
 https://philippdubach.com/posts/kimi-k3-inside-claude-code/
 https://pipevoice.app/
+https://pirc.dev/
 https://platform.claude.com/docs/en/models/fable-5-2/overview
 https://platform.claude.com/docs/en/models/haiku-5-5/overview
 https://platform.claude.com/docs/en/release-notes/overview
@@ -1015,6 +1023,7 @@ https://status.claude.com/incidents/xmhsglsz3h3w
 https://statuslin.es
 https://support.google.com/notebooklm/answer/16296687?hl=en
 https://support.google.com/notebooklm/answer/17003757?hl=en
+https://tanral.com/
 https://techcrunch.com/2026/07/07/the-coding-agent-wars-are-spilling-into-the-rest-of-the-office-claude-cowork/
 https://techcrunch.com/2026/08/05/wispr-flow-is-preparing-to-launch-a-meeting-notetaker-updated-terms-suggest/
 https://tensward.com/blog/ollama-agent-cache
@@ -1070,6 +1079,7 @@ https://www.androidauthority.com/chatgpt-4-5-o3-retired-3672713/
 https://www.androidauthority.com/notebooklm-new-report-formats-3673677/
 https://www.anthropic.com/claude-fable-and-mythos-5-1
 https://www.anthropic.com/news/claude-opus-4-8
+https://www.anyscale.com/blog/migrating-claude-code-traffic
 https://www.avanderlee.com/ai-development/reduce-token-usage-claude-code-codex-cursor/
 https://www.channelnewsasia.com/east-asia/china-anthropic-claude-code-ai-backdoor-security-alert-6240476
 https://www.claudepluginhub.com/blog/claude-code-plugin-context-cost-always-on-tokens
