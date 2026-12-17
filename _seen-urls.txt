@@ -669,6 +669,8 @@ https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1
+https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3
+https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -1044,6 +1046,7 @@ https://therouter.ai/news/gemini-2-flash-deprecation-june-2026-migration/
 https://thomas-witt.com/blog/blog-subagent-model-pin/
 https://thrum.team/
 https://tim-schipper.nl/en/blog/claude-code-context-management
+https://tobiaszander.de/agent-gates/public-repos/
 https://toolshed.run
 https://twitter.com/ClaudeDevs/status/2085794862608318627
 https://twitter.com/ClaudeDevs/status/2090245922685063634
