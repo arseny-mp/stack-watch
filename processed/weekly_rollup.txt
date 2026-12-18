@@ -1,11 +1,16 @@
 📅 <b>Stack Watch — Итоги недели (Weekly Rollup)</b>
 Период: за последние 7 дней
 
-📅 <b>2026-12-11:</b>
+📅 <b>2026-12-18:</b>
+  <b>Do now:</b>
+  • Commit: Merge pull request #5981 from modelcontextprotocol/v2/fix/ghsa-rppc-7… — Обновить MCP-сервер filesystem до последней версии с исправлением уязвимости GHSA-rppc-7pwm-qf4p (~30 минут).
+  • Commit: Merge pull request #5979 from modelcontextprotocol/v2/fix/ghsa-3vc8-q… — Обновить MCP-сервер git до актуальной патченное версии (~30 минут).
+  • HN: Getting Claude Code to Plant Backdoors, at Scale — Обновить промпт-инструкции безопасности для Claude Code и ограничить исполнение сторонних непроверенных скриптов (~1 час).
+  • HN: Rethinking Claude Code best practices — Ознакомиться со статьёй и внедрить новые рекомендации в воркфлоу Claude Code CLI (~1 час).
   <b>Experiment:</b>
-  • HN: Qwen4-35B-A3B at 114 tok/s on RTX 4080 — Протестировать квантованный Qwen4-35B на локальном инференсе через llama.cpp / Ollama (~1 час).
-  • HN: GitHub -Claude-exit: Salvage all Claude Code sessions and data — Протестировать скрипт claude-exit для дампа и экспорт-бэкапа сессий Claude Code (~30 минут).
-  • HN: Show HN: RuleCheck – does Claude Code follow your Claude.md and AGENTS.md? — Запустить RuleCheck в одном из рабочих репозиториев для проверки соблюдения CLAUDE.md (~45 минут).
-  • HN: Show HN: ReplayLens – Local DevTools for Inspecting Claude Code Jsonl Sessions — Установить ReplayLens и протестировать разбор сложных логов сессии Claude Code (~30 минут).
-  • HN: Show HN: Paste one URL into Claude Code and it gets its own Linux machine — Протестировать Hermitbox MCP для изолированного запуска ненадежного кода в Claude Code (~1 час).
+  • HN: Claude Code LSP: non-IDE dependent LSP integration for coding agents — Протестировать интеграцию cclsp в одной из CLI-цепочек Claude Code для проверки автодополнения и навигации (~1 час).
+  • HN: Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app — Развернуть claude-codex-mcp и протестировать взаимодействие агентов на тестовом задаче (~1 час).
+  • HN: AgentID – Shared MCP rooms where Claude Code and Codex hand off work — Опробовать AgentID в эксперименте по передаче задачи от Claude Code к Codex (~1.5 часа).
+  • HN: MCP events are now in beta in Claude Code — Создать тестовую подписку на события в Claude Code и измерить стабильность обработки (~1.5 часа).
+  • HN: Cxc lets Claude Code and Codex work on a task together — Установить cxc и провести сессию совместного парного программирования агентов (~1 час).
 

@@ -5,6 +5,7 @@ https://9to5mac.com/2026/06/04/openai-says-chatgpts-memory-feature-is-getting-sm
 https://accomplish.ai/blog/beltdown-escaping-the-claude-code-sandbox/
 https://adithyanak.com/optimal-hermes-mnemosyne-memory-architecture/
 https://agentcat.app/
+https://agentid.live
 https://agentsim.dev
 https://ai-karma-tracker.github.io/blog/pxpipe-png-prompts/
 https://ai.google.dev/gemini-api/docs/changelog
@@ -18,6 +19,7 @@ https://antigma.ai/blog/2026/07/25/short-prompt-small-models
 https://aofp.github.io/yume/
 https://apicalculators.com/
 https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again
+https://apiiro.com/blog/getting-coding-agents-to-plant-backdoors-at-scale
 https://apiyi.com
 https://appselfhost.com/ollama-v0-30-0-rc31-released-ditches-ggml-layer-for-direct-llama-cpp-integration/
 https://appselfhost.com/ollama-v0-30-1-rc0-released-cline-cli-auto-install-qwen-code-and-radeon-8060s-igpu-support/
@@ -56,6 +58,7 @@ https://claude.com/blog/claude-model-and-effort-level-in-claude-code
 https://claude.com/blog/introducing-dynamic-workflows-in-claude-code
 https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more
 https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models
+https://claude.com/changelog/mcp-event-subscriptions-in-claude-code
 https://claude.com/docs/connectors/google/gmail
 https://claude.com/product/code-review
 https://claude.com/resources/articles/code-review-is-now-generally-available
@@ -64,6 +67,7 @@ https://claude.dev/blog/automating-eval-design-and-hillclimbing/
 https://claude.dev/blog/claude-code-in-the-cloud/
 https://claude.dev/blog/getting-the-most-out-of-opus-5-5/
 https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
+https://claude.dev/blog/rethinking-claude-code-best-practices/
 https://claude.dev/blog/spending-your-effort/
 https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/
 https://clawdline.com/
@@ -404,6 +408,7 @@ https://github.com/dat999zx/knowl
 https://github.com/deepmemteam/deepmem-claude-plugin
 https://github.com/desktop-commander/desktop-commander
 https://github.com/developerfred/agent-blackbox
+https://github.com/dims/cxc/
 https://github.com/divadbaroon/claude-plugins
 https://github.com/dooly6276/claude-bulkhead
 https://github.com/dot-shield/dotshield-releases
@@ -499,6 +504,7 @@ https://github.com/kanjani-ai-research/Vesta
 https://github.com/karanb192/hindcast
 https://github.com/kmcheung12/second-opinion
 https://github.com/kolegadev/Katra-Agentic-Memory
+https://github.com/ktnyt/cclsp
 https://github.com/kuberwastaken/reference
 https://github.com/kunal12203/webify-mcp
 https://github.com/labzink/cc-probeline
@@ -549,6 +555,7 @@ https://github.com/modelcontextprotocol/servers/commit/1629bb33208a9d98b77abce4b
 https://github.com/modelcontextprotocol/servers/commit/274a275dcbe52c6cb18faae118f229b74b9c4809
 https://github.com/modelcontextprotocol/servers/commit/3666944146b0a23d6e7fe5fa8bb13e2a55ee883b
 https://github.com/modelcontextprotocol/servers/commit/3f6aaf4ff6b3d48243f8a94f1ea8dafb574de5ad
+https://github.com/modelcontextprotocol/servers/commit/403b3795cd55fdc8c61df2730af44fe6530d53f7
 https://github.com/modelcontextprotocol/servers/commit/62c66649699130f32cfe5690524d20de446a09fc
 https://github.com/modelcontextprotocol/servers/commit/772e50eb5363fac7c44825ef564b35131c589126
 https://github.com/modelcontextprotocol/servers/commit/78ae7ded41eedddb3c5169bdaa106c91d7b38fde
@@ -562,6 +569,7 @@ https://github.com/modelcontextprotocol/servers/commit/b7edbca57b8107fbd4ab814d8
 https://github.com/modelcontextprotocol/servers/commit/b85db8a8c79a9469c3936e65b7a4e4a07e41b999
 https://github.com/modelcontextprotocol/servers/commit/c6f2dda9f4ad75f85bd53dc46d7d6a707f23878c
 https://github.com/modelcontextprotocol/servers/commit/d73f99efbfd40c3aa1b61e88728b3d49fb52608f
+https://github.com/modelcontextprotocol/servers/commit/dff284732346a5c01b7c7a287243e5d303742219
 https://github.com/modelcontextprotocol/servers/commit/eeca1ddfc28d97c5a165fba4846a141ba3ce00e1
 https://github.com/modelcontextprotocol/servers/commit/f20ce8eaa66bf7a6a6c6294d1c4a4fa23f13c153
 https://github.com/modelcontextprotocol/servers/commit/f46d9578190b476b3501923ea8977d899e8db2cb
@@ -671,6 +679,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4
+https://github.com/ollama/ollama/releases/tag/v0.40.24
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -824,6 +833,7 @@ https://github.com/woladi/macos-vision-mcp
 https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/v0.2.41
 https://github.com/workweave/router
 https://github.com/wtfwhs/tengu-decoded
+https://github.com/x0doit/claude-codex-mcp
 https://github.com/xhluca/session-migrate
 https://github.com/xltvy/openclaw-memgpt
 https://github.com/ydmitry/skill-finder
