@@ -680,6 +680,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4
 https://github.com/ollama/ollama/releases/tag/v0.40.24
+https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -702,6 +703,7 @@ https://github.com/openclaw/openclaw/releases/tag/release-publish%2Fa17bd679979e
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.1-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.7
+https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-alpha.3
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-beta.1
@@ -828,6 +830,7 @@ https://github.com/vukkt/token-warden
 https://github.com/waldekmastykarz/atifact
 https://github.com/wcook04/agent-trace-mechanism
 https://github.com/wdhwg001/csift
+https://github.com/whereisdw/ward
 https://github.com/woct0rdho/transformers5-qwen3.5-recipe
 https://github.com/woladi/macos-vision-mcp
 https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/v0.2.41
@@ -860,6 +863,7 @@ https://imaxxs.com/behavioral-induction-capabilities-shape-execution
 https://infisical.com/blog/dont-give-ai-agents-your-env
 https://iterm2.com/claude-code-integration.html
 https://itmeetsot.eu/posts/2026-08-12-opus5_automode/
+https://jackson-cmd.github.io/claude-multi-desktop/
 https://jameskomo.github.io/config-drift-checker/
 https://jankovd.substack.com/p/claude-can-read-your-secrets
 https://jazzyalex.github.io/agent-sessions/

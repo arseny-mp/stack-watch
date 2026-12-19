@@ -188,7 +188,8 @@
     "v0.40.24",
     "v0.40.24-rc2",
     "v0.40.24-rc1",
-    "v0.40.24-rc0"
+    "v0.40.24-rc0",
+    "v0.40.25"
   ],
   "claude code": [
     "v2.1.165",
@@ -355,7 +356,8 @@
     "v2.1.349",
     "v2.1.351",
     "v2.1.350",
-    "v2.1.352"
+    "v2.1.352",
+    "v2.1.353"
   ],
   "mem0": [
     "v2.4.6",
@@ -635,7 +637,8 @@
     "v20261215-nightly: Keep edge-of-screen windows at their percentage size",
     "v20261216-nightly",
     "v20261217-nightly: Fade tab progress bars into their tab so they read as part of it",
-    "v20261218-nightly: Match Chinese, Japanese and Thai settings search text as substrings"
+    "v20261218-nightly: Match Chinese, Japanese and Thai settings search text as substrings",
+    "v20261219-nightly: Stem settings search words in 22 languages with Snowball"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1098,7 +1101,11 @@
     "2026.12.15",
     "release-publish/699970f5413c-1797588233",
     "release-publish/d72f8b9fa98e-1797559160",
-    "release-publish/d18c59aa15ea-1797578267"
+    "release-publish/d18c59aa15ea-1797578267",
+    "2026.12.18-beta.2",
+    "2026.12.16",
+    "release-publish/41fc74259dab-1797661793",
+    "release-publish/a941dc15d500-1797663376: fix(slack): stop replaying answered thread batches (#227513)"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -7343,7 +7350,31 @@
     "50944471",
     "50942398",
     "50940537",
-    "50939678"
+    "50939678",
+    "50958671",
+    "50954659",
+    "50953615",
+    "50953475",
+    "50963547",
+    "50962878",
+    "50959668",
+    "50958480",
+    "50957745",
+    "50956499",
+    "50964193",
+    "50963481",
+    "50963370",
+    "50962365",
+    "50961618",
+    "50961111",
+    "50959426",
+    "50957644",
+    "50957580",
+    "50956380",
+    "50956174",
+    "50954805",
+    "50954719",
+    "50953568"
   ],
   "tmux": [
     "tmux 3.7-rc",
