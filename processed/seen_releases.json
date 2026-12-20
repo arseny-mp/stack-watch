@@ -189,7 +189,8 @@
     "v0.40.24-rc2",
     "v0.40.24-rc1",
     "v0.40.24-rc0",
-    "v0.40.25"
+    "v0.40.25",
+    "v0.40.25-rc0"
   ],
   "claude code": [
     "v2.1.165",
@@ -638,7 +639,8 @@
     "v20261216-nightly",
     "v20261217-nightly: Fade tab progress bars into their tab so they read as part of it",
     "v20261218-nightly: Match Chinese, Japanese and Thai settings search text as substrings",
-    "v20261219-nightly: Stem settings search words in 22 languages with Snowball"
+    "v20261219-nightly: Stem settings search words in 22 languages with Snowball",
+    "v20261220-nightly: Make shell feminine throughout European Portuguese"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -7374,7 +7376,35 @@
     "50956174",
     "50954805",
     "50954719",
-    "50953568"
+    "50953568",
+    "50972713",
+    "50971838",
+    "50970087",
+    "50968837",
+    "50968353",
+    "50968169",
+    "50967225",
+    "50966836",
+    "50966742",
+    "50966416",
+    "50969408",
+    "50967297",
+    "50976506",
+    "50976393",
+    "50975459",
+    "50974566",
+    "50974475",
+    "50973935",
+    "50973191",
+    "50972866",
+    "50970721",
+    "50970391",
+    "50969269",
+    "50969200",
+    "50969066",
+    "50968901",
+    "50968128",
+    "50967154"
   ],
   "tmux": [
     "tmux 3.7-rc",

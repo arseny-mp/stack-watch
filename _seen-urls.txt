@@ -518,6 +518,7 @@ https://github.com/loopedautomation/whisper
 https://github.com/lowenbjer/claude-terse
 https://github.com/lucastononro/cc-traj-seg
 https://github.com/magestican/claude-code-autosplit
+https://github.com/mantou132/AgentDeck
 https://github.com/marciob/agenttab
 https://github.com/marciob/prompt-refiner
 https://github.com/mateusdcc/pi-gpt-search
@@ -747,6 +748,7 @@ https://github.com/razzant/claudexor
 https://github.com/rebase-energy/hillclimb
 https://github.com/regolo-ai/brick-SR1
 https://github.com/rekol-io/rekol
+https://github.com/researchbook-team/ResearchBook
 https://github.com/rickardstureborg/claude-needs-input
 https://github.com/riktar/memledger
 https://github.com/rivora-dev/rivora
@@ -783,6 +785,7 @@ https://github.com/sofumel/reinwatch
 https://github.com/solodynamo/Ration
 https://github.com/sorantis/portal-ai-plugins/tree/add-shunt-claude/plugins/shunt
 https://github.com/sorena-ai/service-catalog-mcp/tree/main
+https://github.com/sshah03/tasklings
 https://github.com/superalp1985/fame-knowledge-agent-gateway
 https://github.com/svailla4/glimpse
 https://github.com/swapnildahiphale/compactly
@@ -846,6 +849,7 @@ https://github.com/yonk-labs/claude-session-analyzer
 https://github.com/yuliang615/claude-cache-guard
 https://github.com/zaghaghi/toolog
 https://gitlab.com/kriscodes2-claude-plugins/ai-layer
+https://guise.nightmode.dev/
 https://helgesver.re/articles/claude-code-bang-command-caveat
 https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes
 https://help.openai.com/en/articles/20001257
@@ -1099,6 +1103,7 @@ https://www.anthropic.com/claude-fable-and-mythos-5-1
 https://www.anthropic.com/news/claude-opus-4-8
 https://www.anyscale.com/blog/migrating-claude-code-traffic
 https://www.avanderlee.com/ai-development/reduce-token-usage-claude-code-codex-cursor/
+https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
 https://www.channelnewsasia.com/east-asia/china-anthropic-claude-code-ai-backdoor-security-alert-6240476
 https://www.claudepluginhub.com/blog/claude-code-plugin-context-cost-always-on-tokens
 https://www.claudeusage.com/leaderboard
