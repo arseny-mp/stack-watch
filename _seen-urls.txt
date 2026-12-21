@@ -157,6 +157,7 @@ https://github.com/CeriumHQ/cerium
 https://github.com/ChrystianSchutz/ThreadShelf
 https://github.com/Clear-Sights/Makoto
 https://github.com/ConradLu2740/ProactiveAgent
+https://github.com/CryogenicPlanet/agent-compress
 https://github.com/DeibyGS/claudestat
 https://github.com/DeusData/codebase-memory-mcp
 https://github.com/Dhananjay-JSR/claude-mods/tree/main/plugins/intent-lens
@@ -176,6 +177,7 @@ https://github.com/Get-Concord-AI/concord-mcp
 https://github.com/GhetauTudor/esi
 https://github.com/Graphify-Labs/graphify
 https://github.com/HabibiCodeCH/claude-no-bash-detour
+https://github.com/Harshupadhyay-10/agent-skill-packs
 https://github.com/HasanGilani/knock
 https://github.com/Hash-7777/HashMeterAi
 https://github.com/Helter5/agentbridge
@@ -211,6 +213,7 @@ https://github.com/NagaYu/memseal
 https://github.com/NanoNets/Graft
 https://github.com/NeoLabHQ/context-engineering-kit
 https://github.com/NevaMind-AI/memU
+https://github.com/NoyceDev/noyce
 https://github.com/OactoDev/claude-code-field-kit
 https://github.com/Panda-Taps-LLC/watchdeck
 https://github.com/Perpeer/lazychat
@@ -497,6 +500,7 @@ https://github.com/jhickner/tmux-agent-tabs
 https://github.com/jjinendra3/amidumb
 https://github.com/joanseg/specmanager
 https://github.com/joey-io/gauge
+https://github.com/junobustos/pesto
 https://github.com/kabirshah4/muscle-memory
 https://github.com/kageroumado/adrafinil
 https://github.com/kamihork/cckeep
@@ -771,6 +775,8 @@ https://github.com/scornz/dojo
 https://github.com/shimo4228/codex-review
 https://github.com/shirozuki/claude-cli
 https://github.com/shofer-dev/claude-code-live-memory
+https://github.com/sigmashakeinc/sigmashake
+https://github.com/simoneamico-ux-dev/allowance
 https://github.com/simonether/skill-placebo
 https://github.com/skillkeel/skillkeel-starter
 https://github.com/skillsynchq/txcript
@@ -831,6 +837,7 @@ https://github.com/vkuprin/grep-vs-serena-vs-semble
 https://github.com/vssinghh/leaktap
 https://github.com/vukkt/token-warden
 https://github.com/waldekmastykarz/atifact
+https://github.com/wantedvikas/rattle-agent
 https://github.com/wcook04/agent-trace-mechanism
 https://github.com/wdhwg001/csift
 https://github.com/whereisdw/ward
@@ -902,6 +909,7 @@ https://medium.com/@vektormemory/a-practical-guide-to-defending-your-agent-memor
 https://medium.com/zerogpu/how-to-reduce-ai-compute-costs-with-our-claude-code-plugin-routing-lightweight-ai-tasks-to-small-2a265e19c699
 https://mem0.ai/blog/how-to-enable-memory-in-your-agentic-stack-with-a-single-command
 https://mem0.ai/blog/introducing-agentmode-mem0-signup-without-a-human-in-the-loop
+https://mem0.ai/blog/postmortem-december-2026-security-incident
 https://memelang.net/11/
 https://mentedb.com/compare/mem0
 https://merlin.dev
