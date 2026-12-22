@@ -150,6 +150,7 @@ https://github.com/AstrowareAI/taskreceipt
 https://github.com/Avinash-jetwani/jevmem
 https://github.com/BEX-Robotics/rezoom
 https://github.com/Baeta78/token-economy
+https://github.com/Balistid/balistid-lab/tree/main/experiments/2026-12-22-agent-touch
 https://github.com/Bhavya6187/tandem
 https://github.com/Bigbonus/ollama-context-window-check
 https://github.com/CelestoAI/smolfs
@@ -291,6 +292,7 @@ https://github.com/anthropics/claude-code/issues/74066
 https://github.com/anthropics/claude-code/issues/78431
 https://github.com/anthropics/claude-code/issues/79773
 https://github.com/anthropics/claude-code/issues/79808
+https://github.com/anthropics/claude-code/issues/86879
 https://github.com/anthropics/claude-code/issues/91870
 https://github.com/anthropics/claude-code/releases/tag/v2.1.146
 https://github.com/anthropics/claude-code/releases/tag/v2.1.148
@@ -408,6 +410,7 @@ https://github.com/dachev/plan-review
 https://github.com/danielLublinsky/Skill_Atlas
 https://github.com/danielhagever/agent-guardrails-kit
 https://github.com/dat999zx/knowl
+https://github.com/day50-dev/unrefuse
 https://github.com/deepmemteam/deepmem-claude-plugin
 https://github.com/desktop-commander/desktop-commander
 https://github.com/developerfred/agent-blackbox
@@ -709,6 +712,7 @@ https://github.com/openclaw/openclaw/releases/tag/v2026.10.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.1-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.7
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2
+https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-alpha.3
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-beta.1
@@ -1085,6 +1089,7 @@ https://twitter.com/argofowl/status/2091150597374537729
 https://twitter.com/chrislakin/status/2113358733548081528
 https://twitter.com/mitchellh/status/2108296550405619967
 https://twitter.com/samelldev/status/2070213157357072794
+https://tzivia.dev/
 https://uml.gpmai.workers.dev
 https://usageupdates.com/
 https://usecodela.com/
