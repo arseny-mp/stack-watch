@@ -381,6 +381,7 @@ https://github.com/bn-l/claude-autoresearch-mod
 https://github.com/braincompany/sessiongrep
 https://github.com/brandrail-app/brandrail
 https://github.com/browser-memory/bmem
+https://github.com/brstic/men
 https://github.com/bruno-de-queiroz/hoop
 https://github.com/burakgon/ai-usage-menubar
 https://github.com/carloslfu/slotstream
@@ -475,6 +476,7 @@ https://github.com/gnachman/iTerm2/releases/tag/v20261203-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.0
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.7
 https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0
+https://github.com/goran-devetak/TaskTrail
 https://github.com/govinargo-labs/cheesedb/releases/tag/v0.7.0
 https://github.com/grimmerk/memsaga
 https://github.com/gtapps/claude-code-hermit/
@@ -713,6 +715,7 @@ https://github.com/openclaw/openclaw/releases/tag/v2026.10.1-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.10.7
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1
+https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-alpha.3
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-beta.1
@@ -978,6 +981,8 @@ https://news.ycombinator.com/item?id=50365442
 https://news.ycombinator.com/item?id=50467233
 https://news.ycombinator.com/item?id=50530028
 https://news.ycombinator.com/item?id=50844369
+https://news.ycombinator.com/item?id=51016198
+https://news.ycombinator.com/item?id=51024651
 https://note.com/roten/n/nac8aef48851f
 https://novakit.tech/
 https://octamem.com
@@ -1008,6 +1013,7 @@ https://phasespace.co/blog/git-blame-for-your-agents-memory/
 https://philippdubach.com/posts/kimi-k3-inside-claude-code/
 https://pipevoice.app/
 https://pirc.dev/
+https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models
 https://platform.claude.com/docs/en/models/fable-5-2/overview
 https://platform.claude.com/docs/en/models/haiku-5-5/overview
 https://platform.claude.com/docs/en/release-notes/overview
@@ -1027,6 +1033,7 @@ https://release.bar
 https://releasebot.io/updates/openai
 https://research.openanalysis.net/claude/codex/hacking/ai%20hacking/llm/redteam/policy%20violation/2026/06/16/compromised-claude-hacking.html
 https://rill.love/
+https://rocm-matrix.veribulletin.com/
 https://rondoflow.app/
 https://runbook.scosovan.com/claude-code-routine-reported-success-did-nothing/
 https://runtimewire.com/article/claude-code-s-hidden-china-signal
@@ -1054,6 +1061,7 @@ https://status.claude.com/incidents/bbcpk0t2cj4p
 https://status.claude.com/incidents/jbhf20wjmzrf
 https://status.claude.com/incidents/xmhsglsz3h3w
 https://statuslin.es
+https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
 https://support.google.com/notebooklm/answer/16296687?hl=en
 https://support.google.com/notebooklm/answer/17003757?hl=en
 https://tanral.com/
@@ -1077,6 +1085,7 @@ https://thomas-witt.com/blog/blog-subagent-model-pin/
 https://thrum.team/
 https://tim-schipper.nl/en/blog/claude-code-context-management
 https://tobiaszander.de/agent-gates/public-repos/
+https://tools.imuxuan.com/agent-leak-scan/
 https://toolshed.run
 https://twitter.com/ClaudeDevs/status/2085794862608318627
 https://twitter.com/ClaudeDevs/status/2090245922685063634
@@ -1143,6 +1152,7 @@ https://www.maxtaylor.me/articles/i-benchmarked-tdd-guard-it-didn-t-write-better
 https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/
 https://www.narendravardi.com/use-caffeinate-to-keep-claude-code-and-codex-running-on-mac/
 https://www.nlmtools.com/blog/notebooklm-collections-guide
+https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
 https://www.notebookcheck.net/OpenAI-Codex-has-a-bug-that-could-kill-your-SSD-in-under-a-year.1326191.0.html
 https://www.npmjs.com/package/@cognitive-fab/polycheck
 https://www.npmjs.com/package/@lanes-sh/link
