@@ -139,6 +139,7 @@ https://gitdb.net
 https://github.com/0xSero/claude-exit
 https://github.com/0xmmo/crew/
 https://github.com/214140846/browser-hands
+https://github.com/A79-ai/ampup-memory-obsidian
 https://github.com/APareek89/power-coding
 https://github.com/Aarv-1o/Attentry
 https://github.com/AgentMemoryRepo/agentmemoryrepo
@@ -691,6 +692,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3
 https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4
 https://github.com/ollama/ollama/releases/tag/v0.40.24
 https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0
+https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.3
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
@@ -1042,6 +1044,7 @@ https://rzhub.github.io/GateMem/project.html
 https://saudishopper.com.sa/en/claude-code-update-2-1-153/
 https://saudishopper.com.sa/en/claude-code-update-fixes-opus-errors/
 https://sayjot.xyz/blog/claude-code-mcp-notes
+https://schulz81.gumroad.com/l/claude-workflow-kit
 https://screenrecords.app/
 https://secretspec.dev/blog/claude-code-stores-oauth-tokens-in-plaintext/
 https://sessionradar.com
@@ -1095,6 +1098,7 @@ https://twitter.com/DavidAgranovich/status/2098168522862215449
 https://twitter.com/IntCyberDigest/status/2071971609183678544
 https://twitter.com/Nandakishorm1/status/2117000769148957070
 https://twitter.com/argofowl/status/2091150597374537729
+https://twitter.com/bcherny/status/2135821781680509089
 https://twitter.com/chrislakin/status/2113358733548081528
 https://twitter.com/mitchellh/status/2108296550405619967
 https://twitter.com/samelldev/status/2070213157357072794
