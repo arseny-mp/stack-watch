@@ -1,16 +1,8 @@
 📅 <b>Stack Watch — Итоги недели (Weekly Rollup)</b>
 Период: за последние 7 дней
 
-📅 <b>2026-12-18:</b>
-  <b>Do now:</b>
-  • Commit: Merge pull request #5981 from modelcontextprotocol/v2/fix/ghsa-rppc-7… — Обновить MCP-сервер filesystem до последней версии с исправлением уязвимости GHSA-rppc-7pwm-qf4p (~30 минут).
-  • Commit: Merge pull request #5979 from modelcontextprotocol/v2/fix/ghsa-3vc8-q… — Обновить MCP-сервер git до актуальной патченное версии (~30 минут).
-  • HN: Getting Claude Code to Plant Backdoors, at Scale — Обновить промпт-инструкции безопасности для Claude Code и ограничить исполнение сторонних непроверенных скриптов (~1 час).
-  • HN: Rethinking Claude Code best practices — Ознакомиться со статьёй и внедрить новые рекомендации в воркфлоу Claude Code CLI (~1 час).
+📅 <b>2026-12-25:</b>
   <b>Experiment:</b>
-  • HN: Claude Code LSP: non-IDE dependent LSP integration for coding agents — Протестировать интеграцию cclsp в одной из CLI-цепочек Claude Code для проверки автодополнения и навигации (~1 час).
-  • HN: Claude × Codex: an MCP server that lets Claude draw via the Codex desktop app — Развернуть claude-codex-mcp и протестировать взаимодействие агентов на тестовом задаче (~1 час).
-  • HN: AgentID – Shared MCP rooms where Claude Code and Codex hand off work — Опробовать AgentID в эксперименте по передаче задачи от Claude Code к Codex (~1.5 часа).
-  • HN: MCP events are now in beta in Claude Code — Создать тестовую подписку на события в Claude Code и измерить стабильность обработки (~1.5 часа).
-  • HN: Cxc lets Claude Code and Codex work on a task together — Установить cxc и провести сессию совместного парного программирования агентов (~1 час).
+  • HN: Show HN: Getting Codex and Claude to communicate through a shared chat room — Протестировать концепцию взаимодействия Codex и Claude в изолированной среде (~1.5 часа).
+  • HN: Show HN: A sandbox to run Claude Code locally with safeguards — Опробовать patchguard-песочницу для Claude Code CLI и зафиксировать поведение на потенциально опасных командах (~1 час).
 

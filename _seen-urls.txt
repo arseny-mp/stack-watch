@@ -5,6 +5,7 @@ https://9to5mac.com/2026/06/04/openai-says-chatgpts-memory-feature-is-getting-sm
 https://accomplish.ai/blog/beltdown-escaping-the-claude-code-sandbox/
 https://adithyanak.com/optimal-hermes-mnemosyne-memory-architecture/
 https://agentcat.app/
+https://agentchatroom.cloud/
 https://agentid.live
 https://agentsim.dev
 https://ai-karma-tracker.github.io/blog/pxpipe-png-prompts/
@@ -514,6 +515,7 @@ https://github.com/kanjani-ai-research/Vesta
 https://github.com/karanb192/hindcast
 https://github.com/kmcheung12/second-opinion
 https://github.com/kolegadev/Katra-Agentic-Memory
+https://github.com/ktataa/patchbay/tree/patchguard
 https://github.com/ktnyt/cclsp
 https://github.com/kuberwastaken/reference
 https://github.com/kunal12203/webify-mcp
