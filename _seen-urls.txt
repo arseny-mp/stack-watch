@@ -232,6 +232,7 @@ https://github.com/RahulBalakavi/cc-limit-pacer
 https://github.com/RawTrail/RawTrail
 https://github.com/RazinAI/deputy
 https://github.com/RimantasZ/contextspy
+https://github.com/Rynia/vibebrake
 https://github.com/SANTHAN-KUMAR/kllm
 https://github.com/Santosh-Prasad-Verma/ClaudeGate
 https://github.com/SaravananJaichandar/world-model-mcp
@@ -574,6 +575,7 @@ https://github.com/modelcontextprotocol/servers/commit/772e50eb5363fac7c44825ef5
 https://github.com/modelcontextprotocol/servers/commit/78ae7ded41eedddb3c5169bdaa106c91d7b38fde
 https://github.com/modelcontextprotocol/servers/commit/7b1170d1da1e36bc9f553f51e76e64cbfd652b3e
 https://github.com/modelcontextprotocol/servers/commit/81ca19651d2b3dd09c616223f7afc35d1e0e16ba
+https://github.com/modelcontextprotocol/servers/commit/94c3b53cb280bf5800a0c0f1e8187588b9b115a3
 https://github.com/modelcontextprotocol/servers/commit/99215e585c33e08a4fddc66cf04a67f4cbc8a4d6
 https://github.com/modelcontextprotocol/servers/commit/a275196d55d37358e7ec43069fa6d230007a84c7
 https://github.com/modelcontextprotocol/servers/commit/a96189b2af82e1fe8d79e3626e717a6684548662
