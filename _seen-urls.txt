@@ -476,6 +476,7 @@ https://github.com/gnachman/iTerm2/releases/tag/v20260927-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261012-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261109-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v20261203-nightly
+https://github.com/gnachman/iTerm2/releases/tag/v20261227-nightly
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.0
 https://github.com/gnachman/iTerm2/releases/tag/v3.7.7
 https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0
@@ -805,6 +806,7 @@ https://github.com/solodynamo/Ration
 https://github.com/sorantis/portal-ai-plugins/tree/add-shunt-claude/plugins/shunt
 https://github.com/sorena-ai/service-catalog-mcp/tree/main
 https://github.com/sshah03/tasklings
+https://github.com/starlit-sh/yawn
 https://github.com/superalp1985/fame-knowledge-agent-gateway
 https://github.com/svailla4/glimpse
 https://github.com/swapnildahiphale/compactly

@@ -650,7 +650,10 @@
     "v20261219-nightly: Stem settings search words in 22 languages with Snowball",
     "v20261220-nightly: Make shell feminine throughout European Portuguese",
     "v20261225-nightly",
-    "v20261224-nightly"
+    "v20261224-nightly",
+    "v20261227-nightly: Show a zoomed tmux floating pane filling the tab",
+    "v3.7.11",
+    "v3.7.11beta2"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1145,7 +1148,10 @@
     "release-publish/932b5098e197-1798203737",
     "release-publish/b819f31e5255-1798195307",
     "2026.12.24-beta.1",
-    "2026.12.21"
+    "2026.12.21",
+    "v2026.12.24-beta.2",
+    "v2026.12.22",
+    "release-publish/40adfcac1f2c-1798367714: fix(agents): keep MCP tool names when someone joins a chat (#233976)"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -7665,7 +7671,28 @@
     "51052901",
     "51052498",
     "51052089",
-    "51050933"
+    "51050933",
+    "51068182",
+    "51075237",
+    "51074418",
+    "51072622",
+    "51072284",
+    "51071418",
+    "51071280",
+    "51067587",
+    "51063163",
+    "51069760",
+    "51074578",
+    "51074572",
+    "51072977",
+    "51066966",
+    "51066282",
+    "51064505",
+    "51064481",
+    "51063868",
+    "51063780",
+    "51063362",
+    "51062958"
   ],
   "tmux": [
     "tmux 3.7-rc",
