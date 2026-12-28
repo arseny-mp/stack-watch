@@ -234,6 +234,7 @@ https://github.com/RazinAI/deputy
 https://github.com/RimantasZ/contextspy
 https://github.com/Rynia/vibebrake
 https://github.com/SANTHAN-KUMAR/kllm
+https://github.com/SOCRAMbt/AI-OFFICE
 https://github.com/Santosh-Prasad-Verma/ClaudeGate
 https://github.com/SaravananJaichandar/world-model-mcp
 https://github.com/StoneSteel27/AutomatiQ
@@ -385,6 +386,7 @@ https://github.com/braincompany/sessiongrep
 https://github.com/brandrail-app/brandrail
 https://github.com/browser-memory/bmem
 https://github.com/brstic/men
+https://github.com/bruce601080102/MemoWagon
 https://github.com/bruno-de-queiroz/hoop
 https://github.com/burakgon/ai-usage-menubar
 https://github.com/carloslfu/slotstream
@@ -789,6 +791,7 @@ https://github.com/scornz/dojo
 https://github.com/shimo4228/codex-review
 https://github.com/shirozuki/claude-cli
 https://github.com/shofer-dev/claude-code-live-memory
+https://github.com/shovon/pi-freehand-memory
 https://github.com/sigmashakeinc/sigmashake
 https://github.com/simoneamico-ux-dev/allowance
 https://github.com/simonether/skill-placebo
@@ -1047,6 +1050,7 @@ https://runbook.scosovan.com/claude-code-routine-reported-success-did-nothing/
 https://runtimewire.com/article/claude-code-s-hidden-china-signal
 https://rustfoundation.org/media/rust-foundation-welcomes-openai-as-platinum-member-announces-donation-to-rust-project/
 https://rzhub.github.io/GateMem/project.html
+https://safedep.io/blog/oh-my-pi-roboomp-memory
 https://saudishopper.com.sa/en/claude-code-update-2-1-153/
 https://saudishopper.com.sa/en/claude-code-update-fixes-opus-errors/
 https://sayjot.xyz/blog/claude-code-mcp-notes
