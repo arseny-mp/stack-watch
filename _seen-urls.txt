@@ -136,6 +136,7 @@ https://gethrbr.com/blog/claude-md-agents-md-github-study
 https://gist.github.com/AdnaneKhan/0a0edb5620d5214282ef4027caad8950
 https://gist.github.com/carrollco/bec001c7d337b49a7449bc8f9558854c
 https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce
+https://gist.github.com/vseplet/f82928d6bcca631ddfe76744d9137a9e
 https://gitdb.net
 https://github.com/0xSero/claude-exit
 https://github.com/0xmmo/crew/
@@ -714,6 +715,7 @@ https://github.com/openai/codex/releases/tag/rust-v0.137.0
 https://github.com/openclaw/openclaw
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F37ebc85b5e5a-1797317727
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F468054f93c43-1787921799
+https://github.com/openclaw/openclaw/releases/tag/release-publish%2F4be0e67bc2cc-1798516689
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F514a224c6eab-1794576299
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F556a2ee276f0-20260718
 https://github.com/openclaw/openclaw/releases/tag/release-publish%2F61f27aadfebd-1787477342
@@ -1018,6 +1020,7 @@ https://parcle.ai/
 https://past.dev/blog/introducing-past-dev
 https://patrickmccanna.net/inspecting-claude-codes-network-traffic-with-linux-namespaces-and-mitm-proxying-part-1/
 https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/
+https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html
 https://pchalasani.github.io/claude-code-tools/
 https://perseus.observer/blog/built-perseus-vault-obsidian-wasnt-cutting-it/
 https://phasespace.co/blog/git-blame-for-your-agents-memory/
