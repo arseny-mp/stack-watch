@@ -14,6 +14,7 @@ https://ai.google.dev/gemini-api/docs/interactions-breaking-changes-may-2026
 https://aicommander.dev/
 https://aiweekly.co
 https://aiweekly.co/alerts/anthropic-open-sources-claude-code-sandbox-under-apache-20
+https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation
 https://ama2.me/
 https://anona-labs.github.io/mirror/
 https://antigma.ai/blog/2026/07/25/short-prompt-small-models
@@ -702,6 +703,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.24
 https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0
 https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1
 https://github.com/ollama/ollama/releases/tag/v0.40.3
+https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1
 https://github.com/only-cli/oc
 https://github.com/openai/codex/issues/25719
 https://github.com/openai/codex/releases/tag/rust-v0.133.0
@@ -727,6 +729,7 @@ https://github.com/openclaw/openclaw/releases/tag/v2026.10.7
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2
+https://github.com/openclaw/openclaw/releases/tag/v2026.12.24
 https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-alpha.3
 https://github.com/openclaw/openclaw/releases/tag/v2026.6.10-beta.1
@@ -779,6 +782,7 @@ https://github.com/robert-auger/safer-dependencies
 https://github.com/robertkeus/peter
 https://github.com/rondoflow/rondoflow
 https://github.com/ronle/clayrune
+https://github.com/ronnikc/agent-os-protocol
 https://github.com/rwhaling/fuchikoma
 https://github.com/s3onghyun/agent-otel-kit
 https://github.com/sachin-philip/herdr-agent-ask
@@ -830,6 +834,7 @@ https://github.com/tmux/tmux/releases/tag/3.7
 https://github.com/tmux/tmux/releases/tag/3.7a
 https://github.com/tmux/tmux/releases/tag/3.8-rc
 https://github.com/tmux/tmux/releases/tag/3.8-rc2
+https://github.com/tmux/tmux/releases/tag/3.9-rc
 https://github.com/tohid4n/qwen3.8-max-local-coding
 https://github.com/tomascupr/sous-chef
 https://github.com/tomreinert/claude-annotate
@@ -877,6 +882,7 @@ https://github.com/yuliang615/claude-cache-guard
 https://github.com/zaghaghi/toolog
 https://gitlab.com/kriscodes2-claude-plugins/ai-layer
 https://guise.nightmode.dev/
+https://harmonique.one/posts/why-i-disabled-auto-memory-in-claude-code
 https://helgesver.re/articles/claude-code-bang-command-caveat
 https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes
 https://help.openai.com/en/articles/20001257
@@ -1142,6 +1148,7 @@ https://www.anthropic.com/claude-fable-and-mythos-5-1
 https://www.anthropic.com/news/claude-opus-4-8
 https://www.anyscale.com/blog/migrating-claude-code-traffic
 https://www.avanderlee.com/ai-development/reduce-token-usage-claude-code-codex-cursor/
+https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
 https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
 https://www.channelnewsasia.com/east-asia/china-anthropic-claude-code-ai-backdoor-security-alert-6240476
 https://www.claudepluginhub.com/blog/claude-code-plugin-context-cost-always-on-tokens
@@ -1158,6 +1165,7 @@ https://www.fredrin.dev
 https://www.getmycelium.net/
 https://www.helpnetsecurity.com/2026/05/27/anthropic-claude-code-security-guidance-plugin/
 https://www.helpnetsecurity.com/2026/06/17/ai-agents-offensive-cyber-operations-claude-codex/
+https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/
 https://www.jvt.me/posts/2026/11/03/honest-claude-meatproxy/
 https://www.lancedb.com/blog/semantic-memory-for-hermes-agent-with-lancedb
 https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity

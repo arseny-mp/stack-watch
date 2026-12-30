@@ -193,7 +193,9 @@
     "v0.40.25-rc0",
     "v0.40.26",
     "v0.40.26-rc0",
-    "v0.40.26-rc1"
+    "v0.40.26-rc1",
+    "v0.41.0-rc1",
+    "v0.41.0-rc0"
   ],
   "claude code": [
     "v2.1.165",
@@ -655,7 +657,8 @@
     "v3.7.11",
     "v3.7.11beta2",
     "v20261228-nightly: Restore a zoomed tmux pane at the size tmux captured it at",
-    "v20261229-nightly"
+    "v20261229-nightly",
+    "v20261230-nightly: Highlight both halves of a wide character in GPU selections"
   ],
   "openclaw": [
     "v2026.6.5-alpha.2",
@@ -1161,7 +1164,9 @@
     "2026.12.23",
     "release-publish/02545f24b57a-1798524138",
     "2026.12.24-beta.3",
-    "release-publish/4be0e67bc2cc-1798516689: feat(onnx): export GLiClass Instruct models without Python (#234988)"
+    "release-publish/4be0e67bc2cc-1798516689: feat(onnx): export GLiClass Instruct models without Python (#234988)",
+    "v2026.12.24",
+    "release-publish/95cc1691b135-1798597564"
   ],
   "desktop commander (mcp servers)": [
     "f5054df",
@@ -7779,7 +7784,30 @@
     "51099330",
     "51099077",
     "51096308",
-    "51096046"
+    "51096046",
+    "51120460",
+    "51119144",
+    "51123226",
+    "51121611",
+    "51121084",
+    "51120462",
+    "51119709",
+    "51119643",
+    "51119452",
+    "51119258",
+    "51118452",
+    "51118234",
+    "51118208",
+    "51116731",
+    "51115140",
+    "51114741",
+    "51114684",
+    "51114176",
+    "51111913",
+    "51111464",
+    "51110632",
+    "51110606",
+    "51118359"
   ],
   "tmux": [
     "tmux 3.7-rc",
@@ -7793,7 +7821,9 @@
     "tmux 3.8-rc2",
     "tmux 3.8-rc3",
     "tmux 3.8",
-    "tmux 3.8a"
+    "tmux 3.8a",
+    "tmux 3.9-rc",
+    "tmux 3.8b"
   ],
   "openhuman": [
     "v0.57.40",
