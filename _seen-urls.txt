@@ -186,6 +186,7 @@ https://github.com/Harshupadhyay-10/agent-skill-packs
 https://github.com/HasanGilani/knock
 https://github.com/Hash-7777/HashMeterAi
 https://github.com/Helter5/agentbridge
+https://github.com/Hilo-Inc/ai-cli-usage
 https://github.com/HtooTayZa/sawtooth-memory
 https://github.com/IsuruMaduranga/one-code
 https://github.com/IterateAI/compression
@@ -796,6 +797,7 @@ https://github.com/saurabhav88/EnviousWispr
 https://github.com/scornz/dojo
 https://github.com/shimo4228/codex-review
 https://github.com/shirozuki/claude-cli
+https://github.com/shmulc8/private-chat-telemetry
 https://github.com/shofer-dev/claude-code-live-memory
 https://github.com/shovon/pi-freehand-memory
 https://github.com/sigmashakeinc/sigmashake
@@ -843,6 +845,7 @@ https://github.com/tonylee2016/guardians_of_the_token
 https://github.com/toshipepe/tokimeter
 https://github.com/totally-tim/effort-router
 https://github.com/trail-openers/qlaude
+https://github.com/trailhq/Trail-Code
 https://github.com/trailofbits/coop
 https://github.com/treyreynolds/iterm2-status
 https://github.com/tzafrir/whats-agent-doing
@@ -1178,6 +1181,7 @@ https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude
 https://www.narendravardi.com/use-caffeinate-to-keep-claude-code-and-codex-running-on-mac/
 https://www.nlmtools.com/blog/notebooklm-collections-guide
 https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html
 https://www.notebookcheck.net/OpenAI-Codex-has-a-bug-that-could-kill-your-SSD-in-under-a-year.1326191.0.html
 https://www.npmjs.com/package/@cognitive-fab/polycheck
 https://www.npmjs.com/package/@lanes-sh/link
