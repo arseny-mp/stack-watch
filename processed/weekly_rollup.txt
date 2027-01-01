@@ -1,8 +1,7 @@
 📅 <b>Stack Watch — Итоги недели (Weekly Rollup)</b>
 Период: за последние 7 дней
 
-📅 <b>2026-12-25:</b>
+📅 <b>2027-01-01:</b>
   <b>Experiment:</b>
-  • HN: Show HN: Getting Codex and Claude to communicate through a shared chat room — Протестировать концепцию взаимодействия Codex и Claude в изолированной среде (~1.5 часа).
-  • HN: Show HN: A sandbox to run Claude Code locally with safeguards — Опробовать patchguard-песочницу для Claude Code CLI и зафиксировать поведение на потенциально опасных командах (~1 час).
+  • HN: cc10x – The Loop Engine for Claude Code — Протестировать cc10x на отдельном тестовом сценарии для Claude Code CLI (~1 час).
 

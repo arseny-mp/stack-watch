@@ -781,6 +781,7 @@ https://github.com/rivora-dev/rivora
 https://github.com/roandejager/Hillock
 https://github.com/robert-auger/safer-dependencies
 https://github.com/robertkeus/peter
+https://github.com/romiluz13/cc10x
 https://github.com/rondoflow/rondoflow
 https://github.com/ronle/clayrune
 https://github.com/ronnikc/agent-os-protocol
